@@ -873,6 +873,28 @@
       "category": "Talks",
       "entries": [
         {
+          "title": "EFSA Advisory Group on Data Symposium, Dublin",
+          "period": "1 December 2026",
+          "details": "Keynote — Explainable AI.",
+          "meta": "EFSA, Dublin",
+          "id": "cv-11-31",
+          "tags": [
+            "Keynote",
+            "Explainable AI"
+          ]
+        },
+        {
+          "title": "FoodProcess Seminar, Ghent",
+          "period": "19 November 2026",
+          "details": "Keynote — AI & foundation models voor voedselveiligheid.",
+          "meta": "FoodProcess Seminar, Ghent",
+          "id": "cv-11-04",
+          "tags": [
+            "Keynote",
+            "AI for food safety"
+          ]
+        },
+        {
           "title": "ECVPH Scientific Conference, Munich",
           "period": "2026",
           "details": "Keynote: AI foundation models for food safety, European College of Veterinary Public Health scientific conference, Munich.",
@@ -920,17 +942,6 @@
           ]
         },
         {
-          "title": "FoodProcess Seminar, Ghent",
-          "period": "2026",
-          "details": "Keynote — AI & foundation models voor voedselveiligheid.",
-          "meta": "FoodProcess Seminar, Ghent",
-          "id": "cv-11-04",
-          "tags": [
-            "Keynote",
-            "AI for food safety"
-          ]
-        },
-        {
           "title": "Symposium NVT-RA",
           "period": "2026",
           "details": "Keynote presentation.",
@@ -949,17 +960,6 @@
           "tags": [
             "Keynote",
             "Toxicology"
-          ]
-        },
-        {
-          "title": "EFSA Advisory Group on Data Symposium, Dublin",
-          "period": "2026",
-          "details": "Keynote — Explainable AI.",
-          "meta": "EFSA, Dublin",
-          "id": "cv-11-31",
-          "tags": [
-            "Keynote",
-            "Explainable AI"
           ]
         },
         {
