@@ -1,5 +1,7 @@
 # Personal website — Bas van der Velden
 
+**[Open the live personal website](https://basvandervelden.github.io/personalwebsite/)**
+
 A professional, content-first academic website for [basvandervelden.com](https://basvandervelden.com) (domain switch not yet performed).
 
 Built with **React + Vite** and deployed automatically to GitHub Pages.
