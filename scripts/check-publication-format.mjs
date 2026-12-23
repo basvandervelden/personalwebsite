@@ -59,7 +59,16 @@ assert.equal(visibleEntries.length,entries.length-1,'Published SPPIN preprint hi
 assert.ok(visibleEntries.some(entry=>entry.id==='cv-13-11'),'Unpublished Mutlu XAI preprint stays visible');
 assert.ok(!visibleEntries.some(entry=>entry.id==='cv-bib-062'),'Superseded SPPIN preprint is hidden');
 assert.ok(visibleEntries.some(entry=>entry.id==='cv-bib-067'),'SPPIN journal article stays visible');
-assert.deepEqual(publicationGroups.map(group=>visibleEntries.filter(entry=>publicationSection(entry)===group.key).length),[38,11,21,16]);
+// The approved bibliography is a growing inventory. Keep the minimum
+// baseline per group as a regression guard, but allow new publications.
+assert.equal(new Set(entries.map(entry=>entry.id)).size,entries.length,'Publication IDs must be unique');
+const baselineCounts=[38,11,21,16];
+const groupCounts=publicationGroups.map(group=>visibleEntries.filter(entry=>publicationSection(entry)===group.key).length);
+assert.equal(groupCounts.reduce((sum,count)=>sum+count,0),visibleEntries.length,'All visible publications must belong to exactly one display group');
+for (const [index,group] of publicationGroups.entries()) {
+  assert.ok(groupCounts[index]>=baselineCounts[index],
+    'Publication count fell below approved baseline for '+group.key+': '+groupCounts[index]);
+}
 for (const id of ['cv-13-rafa-2026-niek','cv-13-rafa-2026-andrea','cv-13-effost-2026-daan']) {
   const entry=get(id);
   assert.ok(entry, 'Conference oral must be recorded: '+id);
