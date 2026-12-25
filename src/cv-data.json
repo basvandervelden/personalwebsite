@@ -1281,6 +1281,24 @@
       "category": "Publications",
       "entries": [
         {
+          "id": "cv-13-efsa-ai-regulatory-science-2026",
+          "title": "EFSA, Jozwiak, A., van der Vaart, E., Ercolano, V., Flamini, V., Graham, J., Ioannidou, S., de Martino, M., Ntontou, C., Raulahti, A., Sandberg, M., Sczecina, J., Studer, G., van der Velden, B., Yang, M. (2026). The Use of AI in Food Safety Regulatory Science. EFSA Supporting Publications, EN-12502.",
+          "period": "2026",
+          "details": "Published 18 December 2026; 55 pp.",
+          "meta": "Technical report · EN-12502",
+          "group": "AI, data science and food safety",
+          "links": [
+            {
+              "label": "DOI",
+              "url": "https://doi.org/10.2903/sp.efsa.2026.EN-12502"
+            }
+          ],
+          "paperTitle": "The Use of AI in Food Safety Regulatory Science",
+          "authors": "EFSA; Jozwiak, A; van der Vaart, E; Ercolano, V; Flamini, V; Graham, J; Ioannidou, S; de Martino, M; Ntontou, C; Raulahti, A; Sandberg, M; Sczecina, J; Studer, G; van der Velden, B; Yang, M",
+          "journal": "EFSA Supporting Publications",
+          "publicationType": "Report"
+        },
+        {
           "id": "cv-13-01",
           "title": "van Meer, F., Takeuchi, M., Ochieng, P.E., Tavelli, R., Gerssen, A., et al., van der Velden, B.H.M. (2026). Artificial intelligence in food safety. npj Science of Food, 10, 294.",
           "period": "2026",

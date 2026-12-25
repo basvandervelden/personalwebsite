@@ -2,6 +2,7 @@
   "notes": "Manually reviewed, overlapping topical tags for publications. These are not output types. Unlisted records remain visible under All topics.",
   "topics": {
     "AI": [
+      "cv-13-efsa-ai-regulatory-science-2026",
       "cv-13-01",
       "cv-13-02",
       "cv-13-03",
@@ -84,6 +85,7 @@
       "cv-13-08"
     ],
     "Food safety": [
+      "cv-13-efsa-ai-regulatory-science-2026",
       "cv-13-01",
       "cv-13-02",
       "cv-13-03",
