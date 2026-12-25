@@ -4,6 +4,7 @@ import categories from './publication-categories.json' with { type: 'json' };
 const conferencePapers = new Set(categories.fullConferencePapers);
 const conferenceAbstracts = new Set(categories.conferenceAbstractsPosters);
 const journalAbstracts = new Set(categories.journalMeetingAbstracts);
+const journalTechnicalReports = new Set(categories.journalTechnicalReports || []);
 const nonResearchJournalOutputs = new Set(categories.journalNonResearchOutputs);
 export const supersededPreprints = categories.supersededPreprints || {};
 
@@ -22,6 +23,7 @@ export function isSupersededPreprint(entry) {
 export function publicationSection(entry) {
   if (journalAbstracts.has(entry.id) || conferenceAbstracts.has(entry.id)) return 'conferenceAbstract';
   if (conferencePapers.has(entry.id)) return 'conferencePaper';
+  if (journalTechnicalReports.has(entry.id) && entry.publicationType === 'Technical report') return 'journal';
   if (entry.publicationType === 'Journal article' && !nonResearchJournalOutputs.has(entry.id)) return 'journal';
   return 'other';
 }

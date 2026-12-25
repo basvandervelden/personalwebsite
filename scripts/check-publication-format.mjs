@@ -54,6 +54,10 @@ for (const [preprintId, journalId] of Object.entries(supersededPreprints)) {
   assert.equal(get(preprintId).publicationType,'Preprint','Only hide preprints');
   assert.equal(get(journalId).publicationType,'Journal article','Replacement must be journal-published');
 }
+const efsaTechnicalReport=get('cv-13-efsa-ai-regulatory-science-2026');
+assert.equal(publicationSection(efsaTechnicalReport),'journal','EFSA Supporting Publications technical report belongs in journal publications');
+assert.equal(publicationDisplayType(efsaTechnicalReport),'Technical report','Technical report must not be presented as a research article');
+assert.equal(typeof efsaTechnicalReport.impactFactor,'undefined','Do not attach an impact factor to the EFSA technical report');
 const visibleEntries=entries.filter(entry=>!isSupersededPreprint(entry));
 assert.equal(visibleEntries.length,entries.length-1,'Published SPPIN preprint hidden without deleting its record');
 assert.ok(visibleEntries.some(entry=>entry.id==='cv-13-11'),'Unpublished Mutlu XAI preprint stays visible');
