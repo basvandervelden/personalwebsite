@@ -76,7 +76,7 @@ function entryLines(entry,isPub=false) {
     const venue=formatPublicationVenue(entry.journal);
     const parts=[venue,publicationDisplayType(entry)];
     if(publicationSection(entry)==='journal'&&Number.isFinite(entry.impactFactor)&&entry.impactFactorYear)
-      parts.push('JIF '+entry.impactFactorYear+': '+entry.impactFactor.toFixed(1));
+      parts.push('JIF '+entry.impactFactor.toFixed(1));
     result.push(line(parts.filter(Boolean).join('  |  '),{color:muted,italics:true,size:17}));
   } else {
     if(entry.meta)result.push(line(entry.meta,{color:muted,italics:true,size:18}));

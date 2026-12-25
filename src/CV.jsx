@@ -54,7 +54,7 @@ function Entry({entry,compact}) {
         <div className="cv-pub-details">
           {entry.journal && <span className="cv-pub-journal">{formatPublicationVenue(entry.journal)}</span>}
           {publicationDisplayType(entry)!=='Journal article' && <span className="cv-pub-kind">{publicationDisplayType(entry)}</span>}
-          {publicationSection(entry)==='journal' && entry.impactFactor>0 && <span className="cv-impact-factor">IF {entry.impactFactor.toFixed(1)} <small>({entry.impactFactorYear||2025})</small></span>}
+          {publicationSection(entry)==='journal' && entry.impactFactor>0 && <span className="cv-impact-factor">IF {entry.impactFactor.toFixed(1)}</span>}
         </div>
       </> : <>
         <h3>{displayTitle}</h3>
